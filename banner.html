@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>McBride STEAM Expo banner</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Graduate&family=Montserrat:ital,wght@1,800&display=swap" rel="stylesheet">
+<script>
+/* ==========================================================
+   EDIT HERE. Each page's banner is one line.
+   title:     the big title (two words over 10 letters stack on two lines)
+   highlight: which letter gets the colored tile, counting letters
+              from 1 and skipping spaces (RESEARCH GRANTS -> 11 = A in GRANTS)
+   subtitle:  the gold line under the title
+   The tile color and icon follow the highlighted letter (S, T, E, A, M).
+   Use in Google Sites: Embed > By URL > .../banner.html?page=about
+   ========================================================== */
+const PAGES = {
+  'about': { title: 'ABOUT', highlight: 1, subtitle: "Why we are building the McBride STEAM Expo" },
+  'students': { title: 'STUDENTS', highlight: 2, subtitle: "Compete, create, and showcase your work" },
+  'rules': { title: 'RULES', highlight: 4, subtitle: "Everything you need to know to compete" },
+  'sign-up': { title: 'SIGN UP', highlight: 1, subtitle: "Register your project for the Expo" },
+  'research-grants': { title: 'RESEARCH GRANTS', highlight: 11, subtitle: "Funding to bring your project to life" },
+  'sponsors': { title: 'SPONSORS', highlight: 1, subtitle: "Invest in Long Beach's next innovators" },
+  'volunteers': { title: 'VOLUNTEERS', highlight: 7, subtitle: "Help us build something great" },
+  'organizers': { title: 'ORGANIZERS', highlight: 4, subtitle: "Join the team that makes the Expo happen" },
+  'judges': { title: 'JUDGES', highlight: 6, subtitle: "Share your expertise with the next generation" },
+  'event-day': { title: 'EVENT DAY', highlight: 5, subtitle: "Lend a hand on the big day" },
+  'volunteer-hours': { title: 'VOLUNTEER HOURS', highlight: 7, subtitle: "Earn community service hours for your help" },
+  'newsroom': { title: 'NEWSROOM', highlight: 8, subtitle: "The latest news from the McBride STEAM Expo" },
+  'contact': { title: 'CONTACT', highlight: 4, subtitle: "Questions? We would love to hear from you" },
+};
+</script>
+<style>
+*{box-sizing:border-box}
+html,body{background:transparent}
+body{margin:0;height:100vh;overflow:hidden;color:#fff}
+/* ---- inner pages ---- */
+body.pg{display:flex;align-items:center}
+.pg .s{position:relative;--f:8vw}
+.pg .w{display:flex;align-items:center;font:var(--f) 'Archivo Black',Impact;line-height:1.1}
+.pg .w+.w{margin-top:.1em}
+.pg .w>*{margin:0 .03em}
+.pg .w u{width:.3em}
+.pg i{position:relative;width:.95em;height:1.05em;border-radius:.1em;display:flex;align-items:center;justify-content:center;font-style:normal;margin:0 .06em}
+.pg i svg{position:absolute;inset:7% 4% 0;width:92%;opacity:.4;fill:none;stroke:#fff;stroke-width:7;stroke-linecap:round}
+.pg p{margin:.9vw 0 0 .1vw;font:italic 800 2.3vw Montserrat,sans-serif;color:#f2c52b}
+@media(max-width:480px){.pg .s{--f:9.2vw}.pg p{font-size:3.6vw;margin-top:2vw;padding-right:4vw}}
+</style>
+<style id="homecss"></style>
+</head>
+<body>
+<template id="home">
+<div class=s><img class=l src="https://lh3.googleusercontent.com/d/1XiUsiTmCPYcjy2DGBKgq5tnM3UTmdTPR"><div><div class=h>McBRIDE HIGH SCHOOL</div><div class=r><div class=q><i style=background:#2f6fe0><svg viewBox="0 0 100 100"><ellipse cx=50 cy=50 rx=40 ry=15 /><ellipse cx=50 cy=50 rx=40 ry=15 transform="rotate(60 50 50)"/><ellipse cx=50 cy=50 rx=40 ry=15 transform="rotate(120 50 50)"/></svg>S</i><i style=background:#23843a><svg viewBox="0 0 100 100"><path d="M30 8V40L50 60V92M70 8V30L58 42M14 60H34L44 70M86 70H66V92"/></svg>T</i><i style=background:#d4501b><svg viewBox="0 0 100 100"><circle cx=50 cy=50 r=32 stroke-width=14 stroke-dasharray="8.4 8.4"/><circle cx=50 cy=50 r=14 /></svg>E</i><i style=background:#6a32a0><svg viewBox="0 0 100 100"><path d="M50 12C22 12 8 32 10 52 12 72 30 86 48 86 58 86 58 76 52 70 46 64 52 56 62 58 78 60 90 50 88 36 86 22 70 12 50 12ZM96 4L66 50"/></svg>A</i><i style=background:#b81f2c><svg viewBox="0 0 100 100"><path d="M4 56H28L36 36 46 80 58 18 66 56H96"/></svg>M</i></div><div class=e>EXPO</div></div><div class=g>A Student Showcase of Innovation, Creativity, and Real-World Solutions</div></div><div class=c>COMING<b>2027</b></div></div>
+</template>
+<script>
+const COLORS = {S:'#2f6fe0',T:'#23843a',E:'#d4501b',A:'#6a32a0',M:'#b81f2c'};
+const ICONS = {"S": "<ellipse cx=50 cy=50 rx=40 ry=15 /><ellipse cx=50 cy=50 rx=40 ry=15 transform=\"rotate(60 50 50)\"/><ellipse cx=50 cy=50 rx=40 ry=15 transform=\"rotate(120 50 50)\"/>", "T": "<path d=\"M30 8V40L50 60V92M70 8V30L58 42M14 60H34L44 70M86 70H66V92\"/>", "E": "<circle cx=50 cy=50 r=32 stroke-width=14 stroke-dasharray=\"8.4 8.4\"/><circle cx=50 cy=50 r=14 />", "A": "<path d=\"M50 12C22 12 8 32 10 52 12 72 30 86 48 86 58 86 58 76 52 70 46 64 52 56 62 58 78 60 90 50 88 36 86 22 70 12 50 12ZM96 4L66 50\"/>", "M": "<path d=\"M4 56H28L36 36 46 80 58 18 66 56H96\"/>"};
+const HOME_CSS = "\n*{box-sizing:border-box}\nbody.home{margin:0;height:100vh;overflow:hidden;background:transparent;color:#fff;font:1vw Montserrat,sans-serif;display:flex;align-items:center;justify-content:center}\n.s{position:relative;display:flex;align-items:center;gap:3em}\n.l{width:16em;height:16em;object-fit:cover;flex:none;border-radius:50%;border:.4em solid #f2c52b}\n.h{font:2.3em Graduate,serif;letter-spacing:.12em}\n.r{display:flex;align-items:center;gap:1.8em;margin:1em 0}\n.q{display:flex;gap:.56em}\ni{position:relative;width:7vw;height:7.6vw;border-radius:.7vw;display:flex;align-items:center;justify-content:center;font:normal 6.2em 'Archivo Black',Impact}\ni svg{position:absolute;inset:7% 4% 0;width:92%;opacity:.4;fill:none;stroke:#fff;stroke-width:7;stroke-linecap:round}\n.e{font:5.4em 'Archivo Black',Impact;letter-spacing:.13em;color:#f2c52b}\n.g{font-size:1.4em;font-weight:800;font-style:italic}\n.c{background:#f2c52b;color:#0c2252;border-radius:50%;width:11vw;height:11vw;display:grid;place-content:center;text-align:center;font:800 1.2em Montserrat;letter-spacing:.15em}\n.c b{font:2.7em 'Archivo Black';letter-spacing:0}\n@media(max-width:480px){.l,.g{display:none}.s{flex-direction:column;gap:1.2em;text-align:center}.h{font-size:3.6em}.r{flex-direction:column;gap:.8em;margin:.6em 0 0}i{width:12.5vw;height:13.5vw;font-size:11.2em}.e{font-size:8em}.c{width:auto;height:auto;border-radius:5em;display:flex;gap:.5em;align-items:center;padding:.3em 1.5em;font-size:2.6em}.c b{font-size:1.4em}}\n";
+const key = (new URLSearchParams(location.search).get('page') || 'home').toLowerCase();
+if (key === 'home' || !PAGES[key]) {
+  document.getElementById('homecss').textContent = HOME_CSS;
+  document.body.className = 'home';
+  document.body.appendChild(document.getElementById('home').content.cloneNode(true));
+} else {
+  const p = PAGES[key];
+  const letters = p.title.replace(/ /g,'');
+  const words = letters.length > 10 ? p.title.split(' ') : [p.title];
+  let n = 0, out = '';
+  for (const w of words) {
+    let row = '';
+    for (const ch of w) {
+      if (ch === ' ') { row += '<u></u>'; continue; }
+      n++;
+      const L = ch.toUpperCase();
+      row += (n === p.highlight && COLORS[L])
+        ? `<i style="background:${COLORS[L]}"><svg viewBox="0 0 100 100">${ICONS[L]}</svg>${ch}</i>`
+        : `<span>${ch}</span>`;
+    }
+    out += `<div class="w">${row}</div>`;
+  }
+  const s = document.createElement('div');
+  s.className = 's';
+  s.innerHTML = out + '<p></p>';
+  s.querySelector('p').textContent = p.subtitle;
+  document.body.className = 'pg';
+  document.body.appendChild(s);
+}
+</script>
+</body>
+</html>
