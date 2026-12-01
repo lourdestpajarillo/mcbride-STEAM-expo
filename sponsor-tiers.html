@@ -18,8 +18,8 @@
   @media (max-width: 420px) {
     li { gap: 10px; margin-bottom: 10px; }
     .dot { flex-basis: 18px; height: 18px; border-width: 2px; }
-    .name { font-size: 14px; margin-bottom: 2px; }
-    .desc { font-size: 14px; }
+    .name, .desc { display: inline; font-size: 14px; line-height: 1.25; }
+    .name::after { content: ': '; }
   }
 </style>
 </head>
