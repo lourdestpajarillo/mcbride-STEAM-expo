@@ -14,6 +14,13 @@
   .dot { flex: 0 0 22px; height: 22px; border-radius: 50%; box-sizing: border-box; border: 3px solid; margin-top: 1px; }
   .name { font-weight: 700; font-size: 16px; line-height: 1.2; margin: 0 0 4px; }
   .desc { font-size: 16px; line-height: 1.2; margin: 0; }
+  /* Phones: Google Sites shrinks the embed box, so tighten the list */
+  @media (max-width: 420px) {
+    li { gap: 10px; margin-bottom: 10px; }
+    .dot { flex-basis: 18px; height: 18px; border-width: 2px; }
+    .name { font-size: 14px; margin-bottom: 2px; }
+    .desc { font-size: 14px; }
+  }
 </style>
 </head>
 <body>
@@ -48,6 +55,17 @@ for (const [name, desc, fill, edge] of TIERS) {
   li.append(dot, box);
   ul.appendChild(li);
 }
+// If the list is taller than the embed box, shrink it to fit instead of cutting it off.
+function fit() {
+  const root = document.documentElement;
+  root.style.zoom = 1;
+  const need = root.scrollHeight, have = window.innerHeight;
+  if (have > 0 && need > have) root.style.zoom = (have / need).toFixed(3);
+}
+window.addEventListener('load', fit);
+window.addEventListener('resize', fit);
+if (document.fonts) document.fonts.ready.then(fit);
+fit();
 </script>
 </body>
 </html>
