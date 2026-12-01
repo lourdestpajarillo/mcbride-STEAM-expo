@@ -9,6 +9,7 @@ Live site: https://www.mcbridesteamexpo.com
 | File / folder | Purpose |
 |---|---|
 | `banner.html` | One file that draws every page banner (title, subtitle, and the Home banner). |
+| `sponsor-tiers.html` | Sponsor tier list with a colored circle for each tier (Sponsors page). Edit the `TIERS` list at the top. |
 | `logo.png` | School/Expo logo used on the Home banner. |
 | `site-images/` | Card images used on the Home, Students, and Volunteers pages. |
 
