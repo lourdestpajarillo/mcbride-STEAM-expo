@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>McBride STEAM Expo sponsor wall</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; background: transparent; }
+  body { font-family: Montserrat, Arial, sans-serif; color: #0C2252; }
+  .wall { display: grid; grid-template-columns: repeat(auto-fill, 220px); justify-content: center; gap: 20px; padding: 4px 0; }
+  .card { display: flex; flex-direction: column; align-items: center; gap: 10px; text-decoration: none; color: inherit; }
+  .tile { width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; display: flex; align-items: center; justify-content: center; box-sizing: border-box; padding: 18px 22px; }
+  .tile.dark { background: #0C2252; }
+  .tile.light { background: #FFFFFF; border: 1px solid #D5DCEB; }
+  .tile img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .name { font-weight: 700; font-size: 15px; text-align: center; margin: 0; }
+  @media (max-width: 420px) {
+    .wall { grid-template-columns: repeat(auto-fill, 150px); gap: 14px; }
+    .name { font-size: 13px; }
+  }
+</style>
+</head>
+<body>
+<!-- ==========================================================
+     EDIT HERE. One line per sponsor:
+     [name, logo file in site-images/, tile ('dark' for white logos,
+      'light' for dark or color logos), website link (or '')]
+     Use in Google Sites: Embed > By URL > .../sponsor-wall.html
+     ========================================================== -->
+<script>
+const SPONSORS = [
+  ['Relativity Space', 'site-images/sponsor-relativity-space.png', 'dark', 'https://www.relativityspace.com/'],
+];
+</script>
+<div class="wall" id="wall"></div>
+<script>
+const wall = document.getElementById('wall');
+for (const [name, logo, tile, url] of SPONSORS) {
+  const card = document.createElement(url ? 'a' : 'div');
+  card.className = 'card';
+  if (url) { card.href = url; card.target = '_blank'; card.rel = 'noopener'; }
+  const t = document.createElement('div');
+  t.className = 'tile ' + (tile === 'light' ? 'light' : 'dark');
+  const img = document.createElement('img');
+  img.src = logo; img.alt = name + ' logo';
+  t.appendChild(img);
+  const n = document.createElement('p');
+  n.className = 'name'; n.textContent = name;
+  card.append(t, n);
+  wall.appendChild(card);
+}
+// If the wall is taller than the embed box, shrink it to fit instead of cutting it off.
+function fit() {
+  const root = document.documentElement;
+  root.style.zoom = 1;
+  const need = root.scrollHeight, have = window.innerHeight;
+  if (have > 0 && need > have) root.style.zoom = (have / need).toFixed(3);
+}
+window.addEventListener('load', fit);
+window.addEventListener('resize', fit);
+if (document.fonts) document.fonts.ready.then(fit);
+fit();
+</script>
+</body>
+</html>
