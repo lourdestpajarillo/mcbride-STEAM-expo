@@ -12,7 +12,7 @@ Live site: https://www.mcbridesteamexpo.com
 | `sponsor-tiers.html` | Sponsor tier list with a colored circle for each tier (Sponsors page). Edit the `TIERS` list at the top. |
 | `sponsor-wall.html` | Sponsor logo grid (Sponsors page). Add one line per sponsor to the `SPONSORS` list; logos go in `site-images/` as `sponsor-<name>.png`. |
 | `logo.png` | School/Expo logo used on the Home banner. |
-| `site-images/` | Card images used on the Home, Students, and Volunteers pages. |
+| `site-images/` | Card images used on the Home, Students, and Volunteers pages, plus sponsor logos (`sponsor-<name>.png`) used by `sponsor-wall.html`. |
 
 ## How the banners work
 
@@ -28,9 +28,34 @@ In Google Sites, add each banner with **Insert → Embed → By URL** and paste 
 
 ## Updating a banner
 
-1. Edit the `PAGES` list near the bottom of `banner.html` (title, highlighted letter, subtitle). `highlight` counts letters from 1, skipping spaces.
+1. Edit the `PAGES` list near the top of `banner.html` (title, highlighted letter, subtitle). `highlight` counts letters from 1, skipping spaces.
 2. Commit to `main`. GitHub Pages republishes within a minute or two.
 3. Reload the page in Sites. No change to the embed is needed.
+
+## Sponsors page embeds
+
+Both are added in Google Sites with **Insert → Embed → By URL**:
+
+```
+https://lourdestpajarillo.github.io/mcbride-STEAM-expo/sponsor-tiers.html
+https://lourdestpajarillo.github.io/mcbride-STEAM-expo/sponsor-wall.html
+```
+
+### Sponsor tiers (`sponsor-tiers.html`)
+
+- Edit the `TIERS` list at the top. Each line is `[name, description, circle fill color, circle border color]`.
+- Desktop shows the tier name above its description; phones show them on one line to save space.
+- Google Sites keeps an embed box at the same shape (width to height) on every screen, so the box grows on wide screens and shrinks on phones. If the list is taller than the box, it shrinks itself to fit instead of being cut off. If you add tiers or longer descriptions, make the embed box taller in Sites.
+
+### Sponsor wall (`sponsor-wall.html`)
+
+- Add one line per sponsor to the `SPONSORS` list: `[name, logo file, tile, website link]`.
+- Put the logo in `site-images/` as `sponsor-<name>.png` (transparent PNG works best).
+- `tile`: `'dark'` (navy tile) for white logos, `'light'` (white tile) for dark or color logos.
+- The website link opens in a new tab; use `''` for no link.
+- Logos are centered and wrap into rows as more sponsors are added. Make the embed box taller in Sites when a new row is needed.
+
+After a change, commit to `main`. GitHub Pages can take a few minutes to update, and browsers may show the old version for up to about 10 minutes.
 
 ## Images
 
