@@ -12,7 +12,7 @@ Live site: https://www.mcbridesteamexpo.com
 | `sponsor-tiers.html` | Sponsor tier list with a colored circle for each tier (Sponsors page). Edit the `TIERS` list at the top. |
 | `sponsor-wall.html` | Sponsor logo grid (Sponsors page). Add one line per sponsor to the `SPONSORS` list; logos go in `site-images/` as `sponsor-<name>.png`. |
 | `logo.png` | School/Expo logo used on the Home banner. |
-| `site-images/` | Card images used on the Home, Students, and Volunteers pages, plus sponsor logos (`sponsor-<name>.png`) used by `sponsor-wall.html`. |
+| `site-images/` | Card images used on the Home, Students, and Volunteers pages, plus sponsor logos (`sponsor-<name>.png`) used by `sponsor-wall.html` and `instagram-qr.png` (Instagram follow QR code on the Contact page). |
 
 ## How the banners work
 
