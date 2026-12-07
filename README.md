@@ -4,6 +4,16 @@ Hosted files for the McBride High School STEAM Expo website (Google Sites). Serv
 
 Live site: https://www.mcbridesteamexpo.com
 
+## Web address for these files
+
+These files are served at **https://assets.mcbridesteamexpo.com** (a custom domain for GitHub Pages). Use that address for every embed and image on the site.
+
+- DNS: a CNAME record at Porkbun, `assets` → `lourdestpajarillo.github.io`.
+- GitHub: Settings → Pages → Custom domain is `assets.mcbridesteamexpo.com`, with Enforce HTTPS on. The `CNAME` file in this repo holds the same value; don't delete it.
+- The old `lourdestpajarillo.github.io/mcbride-STEAM-expo/...` links forward to the new address.
+
+**When handing the site off:** transfer this repo to the new owner's GitHub account, then change the Porkbun CNAME to point at `<new-owner>.github.io` and re-enter the custom domain in the repo's Pages settings. The links on the site don't need to change.
+
 ## What's here
 
 | File / folder | Purpose |
@@ -11,6 +21,7 @@ Live site: https://www.mcbridesteamexpo.com
 | `banner.html` | One file that draws every page banner (title, subtitle, and the Home banner). |
 | `sponsor-tiers.html` | Sponsor tier list with a colored circle for each tier (Sponsors page). Edit the `TIERS` list at the top. |
 | `sponsor-wall.html` | Sponsor logo grid (Sponsors page). Add one line per sponsor to the `SPONSORS` list; logos go in `site-images/` as `sponsor-<name>.png`. |
+| `CNAME` | Custom domain for GitHub Pages (`assets.mcbridesteamexpo.com`). Don't edit or delete. |
 | `logo.png` | School/Expo logo used on the Home banner. |
 | `site-images/` | Card images used on the Home, Students, and Volunteers pages, plus sponsor logos (`sponsor-<name>.png`) used by `sponsor-wall.html` and `instagram-qr.png` (Instagram follow QR code on the Contact page). |
 
@@ -19,7 +30,7 @@ Live site: https://www.mcbridesteamexpo.com
 `banner.html` picks the banner from the `page` value in the URL:
 
 ```
-https://lourdestpajarillo.github.io/mcbride-STEAM-expo/banner.html?page=about
+https://assets.mcbridesteamexpo.com/banner.html?page=about
 ```
 
 Valid values: `home`, `about`, `students`, `rules`, `sign-up`, `research-grants`, `sponsors`, `volunteers`, `organizers`, `judges`, `event-day`, `volunteer-hours`, `newsroom`, `contact`. A missing or unknown value shows the Home banner.
@@ -37,8 +48,8 @@ In Google Sites, add each banner with **Insert → Embed → By URL** and paste 
 Both are added in Google Sites with **Insert → Embed → By URL**:
 
 ```
-https://lourdestpajarillo.github.io/mcbride-STEAM-expo/sponsor-tiers.html
-https://lourdestpajarillo.github.io/mcbride-STEAM-expo/sponsor-wall.html
+https://assets.mcbridesteamexpo.com/sponsor-tiers.html
+https://assets.mcbridesteamexpo.com/sponsor-wall.html
 ```
 
 ### Sponsor tiers (`sponsor-tiers.html`)
@@ -62,7 +73,7 @@ After a change, commit to `main`. GitHub Pages can take a few minutes to update,
 Reference images with their Pages URL, for example:
 
 ```
-https://lourdestpajarillo.github.io/mcbride-STEAM-expo/site-images/students.png
+https://assets.mcbridesteamexpo.com/site-images/students.png
 ```
 
 Google Sites keeps its own copy of images you upload directly, so re-upload there if you replace a file.
