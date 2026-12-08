@@ -19,6 +19,7 @@ These files are served at **https://assets.mcbridesteamexpo.com** (a custom doma
 | File / folder | Purpose |
 |---|---|
 | `banner.html` | One file that draws every page banner (title, subtitle, and the Home banner). |
+| `promo.html` / `promo.mp4` | Promo video player (Home page). Replace `promo.mp4` with a new video of the same name to update it; the thumbnail is `site-images/promo-poster.jpg`. Plays inline on phones, unlike a Drive embed. |
 | `sponsor-tiers.html` | Sponsor tier list with a colored circle for each tier (Sponsors page). Edit the `TIERS` list at the top. |
 | `sponsor-wall.html` | Sponsor logo grid (Sponsors page). Add one line per sponsor to the `SPONSORS` list; logos go in `site-images/` as `sponsor-<name>.png`. |
 | `CNAME` | Custom domain for GitHub Pages (`assets.mcbridesteamexpo.com`). Don't edit or delete. |
