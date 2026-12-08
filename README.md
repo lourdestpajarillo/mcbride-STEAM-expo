@@ -23,7 +23,7 @@ These files are served at **https://assets.mcbridesteamexpo.com** (a custom doma
 | `sponsor-wall.html` | Sponsor logo grid (Sponsors page). Add one line per sponsor to the `SPONSORS` list; logos go in `site-images/` as `sponsor-<name>.png`. |
 | `CNAME` | Custom domain for GitHub Pages (`assets.mcbridesteamexpo.com`). Don't edit or delete. |
 | `logo.png` | School/Expo logo used on the Home banner. |
-| `site-images/` | Card images used on the Home, Students, and Volunteers pages, plus sponsor logos (`sponsor-<name>.png`) used by `sponsor-wall.html` and `instagram-qr.png` (Instagram follow QR code on the Contact page). |
+| `site-images/` | Card images used on the Home, Students, and Volunteers pages, plus sponsor logos (`sponsor-<name>.png`) used by `sponsor-wall.html` `instagram-qr.png` (Instagram follow QR code on the Contact page), and `form-banner.png` (header image for the Google Forms, showing April 16, 2027). |
 
 ## How the banners work
 
